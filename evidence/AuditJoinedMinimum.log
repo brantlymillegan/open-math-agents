@@ -1,0 +1,2 @@
+'A340230.verified_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]

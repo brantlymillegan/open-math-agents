@@ -1,0 +1,727 @@
+{
+  "root": "oeis-a340230",
+  "checker_revision": "5dbb53e472e0283d1df983f6aa2fb978478b9391",
+  "formal_conjectures_revision": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "lean_revision": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "local_platform": "macOS arm64",
+  "leaf_count": 60,
+  "reduction_count": 27,
+  "statement_sha256": "e908ea1bdcc431c15340823f42ef91b5198f9c744cd97ed26a24fea558b0384d",
+  "files": [
+    {
+      "file": "reductions/oeis-a340230.R1.lean",
+      "sha256": "3b020930e26bb52a18aa38853f6133b3f9bd8245f8c70a0fe2afdc9dbf85702d",
+      "bytes": 529,
+      "prerequisite": "statements/oeis-a340230.lean",
+      "receipt": "receipts/reductions--oeis-a340230.R1.json",
+      "receipt_sha256": "1ce36f7f48111e4e6e5266b1fe91ef1f9e7e12a44a4695b4918fe4005daed89e"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H1.lean",
+      "sha256": "25c5b20fd55aefa73db2d6fadd80fe3a22e09f9fb208161402e97b5321d15084",
+      "bytes": 5142,
+      "prerequisite": "reductions/oeis-a340230.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H1.json",
+      "receipt_sha256": "e09181ac762a02691837e8287220d39e782ec08843ee4567559ff33c601d493e"
+    },
+    {
+      "file": "reductions/oeis-a340230.R1.H2.R1.lean",
+      "sha256": "3d3730c96ab60dfc17f497da0838a408e5fa51a60b93166a972e0ebb016090bb",
+      "bytes": 6090,
+      "prerequisite": "reductions/oeis-a340230.R1.lean",
+      "receipt": "receipts/reductions--oeis-a340230.R1.H2.R1.json",
+      "receipt_sha256": "a901c1709e2d75989033676da0db51da11313948fc11215c4ce420ff81ac7a05"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H1.lean",
+      "sha256": "ae0b7c57484425ee96eb626e2a9cf77357374c1e0fb6c9afd90a1d2379675687",
+      "bytes": 382208,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H1.json",
+      "receipt_sha256": "67219d114d2cfc7d05f6cf9f95260fcf9f976313f57fbe7c6edff0e1f40d7827"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H2.lean",
+      "sha256": "dde3ef887b8869f477c2f6c6ca9367fbc9209859beb7d2261e46a8aaa76ad452",
+      "bytes": 364984,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H2.json",
+      "receipt_sha256": "54015e5a201e7a7f39e032c6881eff2b3bb71dfe4329e3d89f3de9786347e0a1"
+    },
+    {
+      "file": "reductions/oeis-a340230.R1.H2.R1.H3.R1.lean",
+      "sha256": "5b6071c955efc7ba82932e9d3dadbe9a938f0655925d54e1df0d19482a770baa",
+      "bytes": 1810,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.lean",
+      "receipt": "receipts/reductions--oeis-a340230.R1.H2.R1.H3.R1.json",
+      "receipt_sha256": "aa55f0c120fc903d41edd76f13143d8ac2d670a972a20230c8efc24091f854fe"
+    },
+    {
+      "file": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H1.R1.lean",
+      "sha256": "7e72183e44fe0a40a628c0e5a200be6a872f3612f424c1bf3aeb179696a5f603",
+      "bytes": 1002,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.lean",
+      "receipt": "receipts/reductions--oeis-a340230.R1.H2.R1.H3.R1.H1.R1.json",
+      "receipt_sha256": "3e2085fc9810940faa51fa3adbc2364a3c718e9dd94f44219476e55436d03291"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H1.R1.H1.lean",
+      "sha256": "e9c81aa1130e99830757c4e2d9e6f151e17960bee8d212e141dca09409963151",
+      "bytes": 378112,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H1.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H1.R1.H1.json",
+      "receipt_sha256": "bbe7b288fa130c4b7b669ab314a54361ce97238ef6a2877b0fe9b3361ac5230b"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H1.R1.H2.lean",
+      "sha256": "05cb1b3eeebdb03b57d131df234f31224408686c0ed294acd8304642107a2a25",
+      "bytes": 415525,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H1.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H1.R1.H2.json",
+      "receipt_sha256": "dd3fccf749a14c65d63cddcfcb0b43d3487d213e19c35d8081e612a7a3ec3a1d"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H1.R1.H3.lean",
+      "sha256": "5977d707e99bfd18f4c858d3f4b2bffcbc395fb67509187c47aad0a00439ee01",
+      "bytes": 491958,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H1.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H1.R1.H3.json",
+      "receipt_sha256": "0b855af25aca5f089da501236a3d573286bc010df50f1074dc9f6dd5b9a995ad"
+    },
+    {
+      "file": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H2.R1.lean",
+      "sha256": "3defff87cc29c35fe6a094e9a4607995d279d4aca2edf0d6d1d0dcafd82c6a41",
+      "bytes": 1114,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.lean",
+      "receipt": "receipts/reductions--oeis-a340230.R1.H2.R1.H3.R1.H2.R1.json",
+      "receipt_sha256": "add191692bf951f19e9824f3b0f0f9d2a784dae0d083ef222ac6eefca496605b"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H2.R1.H1.lean",
+      "sha256": "3ae136979311a9720a50b8ca37a4b69d0dfd04d8341c230cb483c74140a4abdf",
+      "bytes": 198425,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H2.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H2.R1.H1.json",
+      "receipt_sha256": "d8967e86f57ecf7db1bed21efad45b908aab11e6be2fdf5981825b6f9b6a4d1a"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H2.R1.H2.lean",
+      "sha256": "fc2c3534b4463227101905279f6e98e4348cc831af9ec88344f47cb37327755a",
+      "bytes": 300947,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H2.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H2.R1.H2.json",
+      "receipt_sha256": "f9c7612aa68db8b384f31215fa53d4551dec27f5a5abd6ff1d3715e5f1487de3"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H2.R1.H3.lean",
+      "sha256": "a32fa84a9f306aa818284f9dcc6268aecd1c47b2eb8a41032b9a6d48b0d831e2",
+      "bytes": 316506,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H2.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H2.R1.H3.json",
+      "receipt_sha256": "464b67a2626e4afeff932ce958c8dfc0504470efa8c1efde6c92b15be5267ea4"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H2.R1.H4.lean",
+      "sha256": "e8e1c16a2e94df1aef999db077442ddfb323b6dbfd896cc715b0b3fd81093427",
+      "bytes": 223915,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H2.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H2.R1.H4.json",
+      "receipt_sha256": "d6207ed9a3e1632b3d22b078324ec478e1a9f2bc74f84ab9dff3101c8448aed6"
+    },
+    {
+      "file": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.lean",
+      "sha256": "c63795800f4646763626c320b65ed4a1081ccdde229ee3dfc1c353bedd8c46e0",
+      "bytes": 982,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.lean",
+      "receipt": "receipts/reductions--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.json",
+      "receipt_sha256": "eb3753539a1ed32bd5e0e8d4815defdafdc2591369d3a57059eefdd426e069ee"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H1.lean",
+      "sha256": "4f54aa97450eb0b49e4a60c939cb9c2aa75c90e16849a1227578155105a61c4a",
+      "bytes": 201615,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H1.json",
+      "receipt_sha256": "3825eebb5967c5e3ff5a0beda35db38c1a3634e8110a2f44fa84d4dfcde8731e"
+    },
+    {
+      "file": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.lean",
+      "sha256": "3ad66e3fd26e4938a9325bd60efc9e1b63d3540740c27c613064e348a6cf74f5",
+      "bytes": 3840,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.lean",
+      "receipt": "receipts/reductions--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.json",
+      "receipt_sha256": "aa418e49cea310523c9fc80737ef88ed6316349b4b35e112ff88d896f26aef50"
+    },
+    {
+      "file": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.lean",
+      "sha256": "a2da4df76a8dd3f33a5bbd97f02a0fb2036576b7495520222da31d33814eba7b",
+      "bytes": 2387,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.lean",
+      "receipt": "receipts/reductions--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.json",
+      "receipt_sha256": "f9e590ff02e4b04ba5dff8f478cfebbfcbbc1a2df3030feb7168779f2d7751f8"
+    },
+    {
+      "file": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H1.R1.lean",
+      "sha256": "e62a98a6deefa4f4ef1d215ce1f4f8d61812dd94b5640803ae4c7c337bf5e914",
+      "bytes": 1910,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.lean",
+      "receipt": "receipts/reductions--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H1.R1.json",
+      "receipt_sha256": "67c40ef58d295c9200ee897370d370fbe7698c7c6722d5205eee430e12bca679"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H1.R1.H1.lean",
+      "sha256": "a12fb5f8b8cfb008f5ec3d21cf5619d1c02dbbd85cc63a30ea224b057cf45c70",
+      "bytes": 224123,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H1.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H1.R1.H1.json",
+      "receipt_sha256": "f1f8bbabccbd64d15e961b793f97cf66b5e285b093900004e1c6e0dad65de185"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H1.R1.H2.lean",
+      "sha256": "90ffa1133dedbe272c85c8b6aa12840b85aecac91e91562274bcaa7208072714",
+      "bytes": 217607,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H1.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H1.R1.H2.json",
+      "receipt_sha256": "3b3ff5c3bc7739289ea89c08987baa261fca605cac5840d35455bb70338f3b5a"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H1.R1.H3.lean",
+      "sha256": "bdf90ed7feef58174f9a6081b9e8f1186059c2691fb3d2c17c3f863af8527acc",
+      "bytes": 219769,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H1.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H1.R1.H3.json",
+      "receipt_sha256": "3109e4c542a1e8b3a43ffd62f837aeef2239e3fc7de78e5dbbe0d3671874e294"
+    },
+    {
+      "file": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H2.R1.lean",
+      "sha256": "c3ca458236b495ff26ee3812d8a468fdade584fecc72356668b527fc5b1648d4",
+      "bytes": 1932,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.lean",
+      "receipt": "receipts/reductions--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H2.R1.json",
+      "receipt_sha256": "859ad2c7ee2c9dc0615ce02eb96f89dd442669db5cc2888dcec30b0800506c99"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H2.R1.H1.lean",
+      "sha256": "b41759bb4f674be4cdb9f9d2efd5fee84926346bfb4127e12a7f6193c12dede3",
+      "bytes": 223851,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H2.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H2.R1.H1.json",
+      "receipt_sha256": "0d6b7ef0dcc38a62ab3913eb3d09c4df674684017b499b35bcad176d8f98dc14"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H2.R1.H2.lean",
+      "sha256": "35f093719896255b5ed0b5ddb48d5c47de256365c163181cd585aea65e4ba71b",
+      "bytes": 224719,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H2.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H2.R1.H2.json",
+      "receipt_sha256": "d5e8c0cf525dc5d85ea23e3af08ddb2ca4ecde420b8c2230a102400f75e27f7d"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H2.R1.H3.lean",
+      "sha256": "b9f2438022dd363e904d110c01fb580dc8b0bf170cb1f919bc74ec2ad8f41566",
+      "bytes": 224953,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H2.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H2.R1.H3.json",
+      "receipt_sha256": "37d3326f0e7ebcc2904d116236f74d56b6b853f9eacd7c00c04bccd17300d165"
+    },
+    {
+      "file": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H3.R1.lean",
+      "sha256": "486923ddeb2da28956bdcd9f6ac56c22c80e35e0f4434200ea7b515a8259db97",
+      "bytes": 1935,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.lean",
+      "receipt": "receipts/reductions--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H3.R1.json",
+      "receipt_sha256": "439c237dd7427d7ebb5b91cd83c1910ac4125a77b67557fc047bc321158b311c"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H3.R1.H1.lean",
+      "sha256": "35cd917d27a30fa383cab0e5e60cb41beecf725183c0003930c7d3b57a9e1707",
+      "bytes": 221396,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H3.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H3.R1.H1.json",
+      "receipt_sha256": "19831e106934c679a1ddb8a6fe6bdc3b2a27e06678420c2397ac2190af023755"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H3.R1.H2.lean",
+      "sha256": "1e2965769b559c998b3559b01493f011e46b441d5d6c7bc865789ee76eca6df7",
+      "bytes": 214853,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H3.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H3.R1.H2.json",
+      "receipt_sha256": "9a23b924ba1394cd0abbb9c24df2a2e866d1fad6d451e16f9fc69b27be8f3262"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H3.R1.H3.lean",
+      "sha256": "ebe5fddeb7f81405569f3cc80a1956e955c22f014345632e8eb9cec316304752",
+      "bytes": 213731,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H3.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H3.R1.H3.json",
+      "receipt_sha256": "de71fe8759d91f53945a90c035bd4e7d4822eea5b3d21072a044aa7e2c1a7a28"
+    },
+    {
+      "file": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H4.R1.lean",
+      "sha256": "a8a0c80fdd34aae5342bfd13237f5bbf4af623db8878e773295bd10ba2f312a8",
+      "bytes": 1935,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.lean",
+      "receipt": "receipts/reductions--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H4.R1.json",
+      "receipt_sha256": "d82572992862da86b369d76c5853d8e04fa4ed7eb8804c50e49b78706c6b4686"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H4.R1.H1.lean",
+      "sha256": "f339f0e0a558ca8d222d904758b08d422b11100b7f6c499445abc491033f6a24",
+      "bytes": 225114,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H4.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H4.R1.H1.json",
+      "receipt_sha256": "62cfd5b3af1a9dfce5432fcdc46ac929757a3d73f0be315c52e08c26e2b0a290"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H4.R1.H2.lean",
+      "sha256": "939b934d86e87dfbdc19a76603bc4637c362b652a140536c2d4dfbd258b2bb28",
+      "bytes": 223825,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H4.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H4.R1.H2.json",
+      "receipt_sha256": "310b842f5236ef43afbf4cb75dfa5367234bccba98f7f357a00ea6e5f6c0cb9f"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H4.R1.H3.lean",
+      "sha256": "5b3a2a92e711b6e73f31374e2b30d90b05745264402d91467f155bd400e99cea",
+      "bytes": 214027,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H4.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H1.R1.H4.R1.H3.json",
+      "receipt_sha256": "67fd52913f3e935fca725e50a284ebd0ab5e2f436d3ea9eb04f2a12e1fc4eef4"
+    },
+    {
+      "file": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.lean",
+      "sha256": "361c3b6f272e8b3eb8bafdda2dc7f8acc78e131b265aa7a55e8afa6ffc9c2811",
+      "bytes": 2422,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.lean",
+      "receipt": "receipts/reductions--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.json",
+      "receipt_sha256": "98a4cfb66ba2ec88794dc8e09ebceeb19e24827918f17f8baa14549c4e07ed96"
+    },
+    {
+      "file": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.lean",
+      "sha256": "4b75a2855c2805469f2cfb7ef4e7ac004922ea005d2bf1122705045a64f702e3",
+      "bytes": 1938,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.lean",
+      "receipt": "receipts/reductions--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.json",
+      "receipt_sha256": "48bb608c8fe5ab830b3dd08d6aa03f18818d08247018ac1ce2508d32b5691802"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.H1.lean",
+      "sha256": "da3f65defa8a2bcee133bba7df405cd11551f5d98a71a1fa170638bb8296f1da",
+      "bytes": 213993,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.H1.json",
+      "receipt_sha256": "8cf424cb20a50f910479d02ba9f3d4bb25be864ef8b5e3db645f6229e0e51c8d"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.H2.lean",
+      "sha256": "9ecd0e1709cfdb29491285b508e5251691c024d333c4acd398578f0f3d4f7869",
+      "bytes": 224616,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.H2.json",
+      "receipt_sha256": "258a53af43217cf896d2755b5e364518a17fe19011aa77c308cc3ac86db6be7b"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.H3.lean",
+      "sha256": "622532f26a26d05740cf8c215f4cd84dc41b3fae13cb69693421fed660433c0c",
+      "bytes": 221363,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H1.R1.H3.json",
+      "receipt_sha256": "489ec967fc56927665fd83fa0175b422f07ebb028261b676d5dcb5567783ed73"
+    },
+    {
+      "file": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H2.R1.lean",
+      "sha256": "f3616d72e60ce64f27320091e2d6292c7c17c3f3d14b8112217d5bb70ad679f6",
+      "bytes": 1951,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.lean",
+      "receipt": "receipts/reductions--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H2.R1.json",
+      "receipt_sha256": "19f292b0b377bc8fd96ae24028508ee81b6b1b563148b06bb1208d7cc0cc42ee"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H2.R1.H1.lean",
+      "sha256": "a615cb232d43b0f86dfb6a6d607b2f488b81869d6ab49629753b92ab41424414",
+      "bytes": 222478,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H2.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H2.R1.H1.json",
+      "receipt_sha256": "2afab89dbc9eea7d5e29d1ff9c2f78237e717f2bc1258db78e4d1563d78e9bb1"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H2.R1.H2.lean",
+      "sha256": "7ccf094521792327d341bfdf4e5a98ed18e47ae05388522e9080cfb58b48c966",
+      "bytes": 219001,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H2.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H2.R1.H2.json",
+      "receipt_sha256": "3083af442d83817cc4db7efab893e794b7669aef814ed8fe02cf595c861d9e1e"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3.lean",
+      "sha256": "4091f96a2ae9236fea35c7bccd206e622c6b9bb1c53adc5536ee4e3cf6d06f5b",
+      "bytes": 221680,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H2.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H2.R1.H3.json",
+      "receipt_sha256": "44a9e8191ebbc6693e10db11045f0ab6d67233f5ea02d83218fa0d74fd9671ba"
+    },
+    {
+      "file": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H3.R1.lean",
+      "sha256": "5ba30a990d7add6acef90130c3911889d1aaf7cee47e3afec30592ab14524114",
+      "bytes": 1951,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.lean",
+      "receipt": "receipts/reductions--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H3.R1.json",
+      "receipt_sha256": "322bba39e14c61e67bafab2a151daa547d60886f0bbdea85dd388376f1ab540a"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H3.R1.H1.lean",
+      "sha256": "06f64a7dce0af10127c2b59bd6a443292bc6c29f69f28dfcdb28b0f812c4aa5f",
+      "bytes": 222094,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H3.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H3.R1.H1.json",
+      "receipt_sha256": "0b64de8fec680f14b320b9f9e3fda2748311ca1493e874292d2c3db81feb6de8"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H3.R1.H2.lean",
+      "sha256": "58b4a6bb7c29801ad4c5ff66e8eb57672d954e3ba79c213e26e3c6308de381ef",
+      "bytes": 222898,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H3.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H3.R1.H2.json",
+      "receipt_sha256": "bcdbafc926e437b6bf92e130fa4da5c62bd3c0bfbfb1d75ea40b84d200ff2e8d"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H3.R1.H3.lean",
+      "sha256": "2b234413dee6cbf3fdb9d0ecf72ec2535a24d285888fe6d3429c02980a086581",
+      "bytes": 222388,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H3.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H3.R1.H3.json",
+      "receipt_sha256": "c5862b08561a8482528d9df0db15c6f5a530ecd91b9d88c197927ce7c6e29b78"
+    },
+    {
+      "file": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H4.R1.lean",
+      "sha256": "2dce55e089fb2613d787cd7feb4fd20c866611232dd1337baf3cfb707149e53f",
+      "bytes": 1951,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.lean",
+      "receipt": "receipts/reductions--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H4.R1.json",
+      "receipt_sha256": "5d07a5c64141877e6e58c6ebed88ee9d1abd4c9a26ac0d7dd31cdab4b6caf5dd"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H4.R1.H1.lean",
+      "sha256": "687694d136055dfcbdb108b6e36da6acafca02d1f468a6f66e9f0d2ee1d057a3",
+      "bytes": 221584,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H4.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H4.R1.H1.json",
+      "receipt_sha256": "5f06b614273279e72200daf70dbdec3e98bb0a42cc65994da5d1ae15cd8d7b19"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H4.R1.H2.lean",
+      "sha256": "d2c7aad5dd6f401b73a30f8283331d0d69ec3cfc04cc066b94c06648616d2cb4",
+      "bytes": 228555,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H4.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H4.R1.H2.json",
+      "receipt_sha256": "bdb0d5e6c7a178409a26c25db3f296c7a9f050c1c5da376c7ee9f157f497d189"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H4.R1.H3.lean",
+      "sha256": "192b7ec9f14240e07f7104f02558fa1e36f0e93ec7169134561ad7916819bb39",
+      "bytes": 228082,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H4.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H2.R1.H4.R1.H3.json",
+      "receipt_sha256": "2c71695b69cc718652a1f74d084fa72600654359f4c31814b647d42428163e2f"
+    },
+    {
+      "file": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.lean",
+      "sha256": "56808f0f5bd0a080d8d93c20453a5b87e6cf68bbd53e7c95477fb40da181bde9",
+      "bytes": 2443,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.lean",
+      "receipt": "receipts/reductions--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.json",
+      "receipt_sha256": "f69cf0ffb02dd5d2bbc4328f862b6e164d74a5a1eca5905037565d94c48dcf03"
+    },
+    {
+      "file": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H1.R1.lean",
+      "sha256": "bf4ff06d87f56e2a248323b9a5f4c924daec3829339f207c5c160bbc9d8c8be7",
+      "bytes": 1964,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.lean",
+      "receipt": "receipts/reductions--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H1.R1.json",
+      "receipt_sha256": "5b566e3a1fe13574cbec4ae461575c6085f995847035e1a1e355b18965224312"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H1.R1.H1.lean",
+      "sha256": "009cd3a14d17ddc7ee2d87b39fa46f4f3f0dad287581c098902c13e0eccfa89c",
+      "bytes": 225169,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H1.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H1.R1.H1.json",
+      "receipt_sha256": "4383b87d933301bc0beb2d5ba3100410a811cbefddbfaf634c590098bcd897f7"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H1.R1.H2.lean",
+      "sha256": "18a02a712490578f319b6b2647ddf4f0675883107115a39839d7ddef0f3b6ee9",
+      "bytes": 221621,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H1.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H1.R1.H2.json",
+      "receipt_sha256": "8be33a116ae76ba190d3f47dfd1b1c56e5a92739e3d224fccf29fe65398aa848"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H1.R1.H3.lean",
+      "sha256": "6240f92179f956ae25cfb3f3f155bca07f83da9567acd568e3be802230525321",
+      "bytes": 224546,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H1.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H1.R1.H3.json",
+      "receipt_sha256": "21c109fa2ab64e1402c7471f575c778fbf43ec016e37dd0818813f60491300dd"
+    },
+    {
+      "file": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H2.R1.lean",
+      "sha256": "e1c044f767152afb3893065c8fefeb043991d63607a21af556d2b4001d2f8f1a",
+      "bytes": 1967,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.lean",
+      "receipt": "receipts/reductions--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H2.R1.json",
+      "receipt_sha256": "d67973d314a2703fdae541497403ec0b828f8b8a02eeca6cceda2b580f68fb7a"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H2.R1.H1.lean",
+      "sha256": "4e2eae888597002a7f4cd9c1671bf8b854ac79d42b0e8312006823a51bd2ed59",
+      "bytes": 216401,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H2.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H2.R1.H1.json",
+      "receipt_sha256": "062cf1241a5605d2130e7fff12fe570a7ed102dd26a04d076a88148b281a3c46"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H2.R1.H2.lean",
+      "sha256": "2b496410598767a506d96e85f9d795e252c9aa8702e0a788b3dff0874458a3b6",
+      "bytes": 221873,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H2.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H2.R1.H2.json",
+      "receipt_sha256": "88a702025c9df199b01e39054504d2f52bda287ed81c4a20185a2d2d214f1703"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H2.R1.H3.lean",
+      "sha256": "b6372918cf271798632f87d875c305175a5f05ed828c62988e5649ea69360470",
+      "bytes": 219110,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H2.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H2.R1.H3.json",
+      "receipt_sha256": "29950cde2b42bef6fb52dd50fa9b8077b4761d6a8b77e3a3a238358b71d2b8b6"
+    },
+    {
+      "file": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H3.R1.lean",
+      "sha256": "fc353cb44e9523c09fa9805f385309f0861437f8462241d07bce9f06a614cc71",
+      "bytes": 1967,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.lean",
+      "receipt": "receipts/reductions--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H3.R1.json",
+      "receipt_sha256": "a04590c3e00044a754aae4d472f0555c581437dd147a84b538456dd3c3bed26f"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H3.R1.H1.lean",
+      "sha256": "bbc13c40992789221627bb7c563a477871827f4f9994fb837e26e5eb176d1fd2",
+      "bytes": 224348,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H3.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H3.R1.H1.json",
+      "receipt_sha256": "4db62266de2cdfab0df987103e00b5a68d2dcf971a912dc79f867fbc1b8df878"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H3.R1.H2.lean",
+      "sha256": "38ac90685310a10d29b2e9a8f02dfde6e29f45740b7d2ce39c9bb9f6ee907dde",
+      "bytes": 217410,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H3.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H3.R1.H2.json",
+      "receipt_sha256": "0aa062ec6a832f39df41ac9bb19392a13f6c84e92f56788944f21f930fd08a31"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H3.R1.H3.lean",
+      "sha256": "4c94c2c9ce9b24c5eebbb1c6548c25b91c8fbbfa60bdb68ea1dcabd680696cc5",
+      "bytes": 224089,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H3.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H3.R1.H3.json",
+      "receipt_sha256": "b39589dd062d13b17f8ecb1088d7f551e7a8b5c4c2d799bba30821657b0d5494"
+    },
+    {
+      "file": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H4.R1.lean",
+      "sha256": "65cf9fc198fd5f626ddf43da3829cfa0563efd4ed3367c6665ccfbeaa2ecb9fa",
+      "bytes": 1967,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.lean",
+      "receipt": "receipts/reductions--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H4.R1.json",
+      "receipt_sha256": "b161bc0f58d1e3e5d73c374d7a81a28af18d9477e2b2c4a50dfac2ff3f92e751"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H4.R1.H1.lean",
+      "sha256": "92b1a4cd8e1f4338e506518b2790457ecb8c180abb81be82e5e092da7dcecbe2",
+      "bytes": 220532,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H4.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H4.R1.H1.json",
+      "receipt_sha256": "b2d3600e95e8af69195e2ae803ab231b25609d860d918df5199c86edad57822c"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H4.R1.H2.lean",
+      "sha256": "963239b56795686f28a13081b9aef0ff752f1ec8eb840ce904774e027c36495e",
+      "bytes": 221860,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H4.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H4.R1.H2.json",
+      "receipt_sha256": "78c89c36dd2a8e1d06099d8dfdd7a943e61787f4b116f091d4752b67b52cb6a3"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H4.R1.H3.lean",
+      "sha256": "95b95ae764e15ae97c8a34fc59dee532b785f17a9608613b6fa1536d920252f7",
+      "bytes": 219950,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H4.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H3.R1.H4.R1.H3.json",
+      "receipt_sha256": "6795eb9bc31c044495203a03cbfc15cc95763303ff73ede37df71025178c8a9f"
+    },
+    {
+      "file": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.lean",
+      "sha256": "df0cf6211ff04e7fd0cfdcac67534228b6a8116db081d803fa0ec8908e3b52f3",
+      "bytes": 2708,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.lean",
+      "receipt": "receipts/reductions--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.json",
+      "receipt_sha256": "ffc0f68e2c843504fe23d8771fd432ad894fe0d58d94681414672a14c32af877"
+    },
+    {
+      "file": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H1.R1.lean",
+      "sha256": "bbdd1d1a0a39849e0ac44f684075b26fd47b193f9e091c9ae5f8b6ae1f372c70",
+      "bytes": 1967,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.lean",
+      "receipt": "receipts/reductions--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H1.R1.json",
+      "receipt_sha256": "85f8777082649d88d14b0fcfe4643842fdae1f95eab5e788ebadc2304b112984"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H1.R1.H1.lean",
+      "sha256": "139631985b627e1c0cbac7e74c2796cd85f902e0d94f32e7b384babf1330316d",
+      "bytes": 218386,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H1.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H1.R1.H1.json",
+      "receipt_sha256": "4314db4f13ba7c5e23a00d0260cd35ffc58cfcba70ac4acfb5b559c9ab710c04"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H1.R1.H2.lean",
+      "sha256": "4bdc01cf823d1be98a36fd67eed22f88df65c4a00ed16ca1bb98fab4af95b69a",
+      "bytes": 223875,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H1.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H1.R1.H2.json",
+      "receipt_sha256": "a2a51354f8c31cc8b70e2618de9fcf98e8156834f350dc013dd31ec2bade8848"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H1.R1.H3.lean",
+      "sha256": "2b46299368ef6efa88b0620171d4a002d0b18b547c92b762f681ddd4f42e351a",
+      "bytes": 220850,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H1.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H1.R1.H3.json",
+      "receipt_sha256": "eabc07d5c2262ba47f1ce8e1e0e20b64a342b3273c9ad458d35f3c8e82e18392"
+    },
+    {
+      "file": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H2.R1.lean",
+      "sha256": "e89954a3e8456e95c6e7235f2c254845bdacbdfa4a99a0501c39fe02d8a0ce02",
+      "bytes": 1967,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.lean",
+      "receipt": "receipts/reductions--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H2.R1.json",
+      "receipt_sha256": "06ff0287c62028685ae6eb0d7d93c5459eb3a13879b25bef7a687d0a6319426f"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H2.R1.H1.lean",
+      "sha256": "b27a5919289a22b55d2934d896fdcf526a44f53e9b86b4ca3b9a810be05a3f66",
+      "bytes": 220926,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H2.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H2.R1.H1.json",
+      "receipt_sha256": "ab0263bc5d2e33fe0d16db79df4194c56a7941266361b13b8cce1be0556b1d8b"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H2.R1.H2.lean",
+      "sha256": "06c13f30de878fd1367e97f2f1b1dc63bb1722513278ad61ac317f65ce9856e2",
+      "bytes": 220046,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H2.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H2.R1.H2.json",
+      "receipt_sha256": "85887a3cb8ccba6c27c796d7fc356f86b0bd2b1f991b45097730aeb635cc1507"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H2.R1.H3.lean",
+      "sha256": "e338c4647a70e52b8921e7920146c1365408fbe76b62e181c405c21bea8ea893",
+      "bytes": 220165,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H2.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H2.R1.H3.json",
+      "receipt_sha256": "923640bced1570eb7cc8852086f154a897450b15352e9e92f32d62f60dde141a"
+    },
+    {
+      "file": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H3.R1.lean",
+      "sha256": "4cd105ec4e17a965edd05f034e5c4599397797d774726305abcc69cc4e2c78a1",
+      "bytes": 1973,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.lean",
+      "receipt": "receipts/reductions--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H3.R1.json",
+      "receipt_sha256": "6953baeee62288f8cc0cf86f16ead188e7ded333dec1106a73d26a451a75bf42"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H3.R1.H1.lean",
+      "sha256": "4a8aee5aa1402039bcd1c3851cf18a8ebddb031400af6e0996fbbc1e4aa7c755",
+      "bytes": 222543,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H3.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H3.R1.H1.json",
+      "receipt_sha256": "91d13ddbc8102df38d93584c995e72619b821f2f13a36c9d34eee69cee373a48"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H3.R1.H2.lean",
+      "sha256": "fa1b927e5c4d497403ab045f78139a160990729cfe3c36a49b52d0f04ab1888d",
+      "bytes": 230211,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H3.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H3.R1.H2.json",
+      "receipt_sha256": "4f0ea42223662a9103c1e37fdd1a3c84c661fad0fc9de0f23c71e681dcac7324"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H3.R1.H3.lean",
+      "sha256": "c8558a41ec02f498bbfea530de99d35c7ee46f51bad8390f8e035ced92bed0ab",
+      "bytes": 412091,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H3.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H3.R1.H3.json",
+      "receipt_sha256": "2a2c19c42533106ea394c0156d3b1fa7851565c0cf7ec3ceca93ecd20bcc45f9"
+    },
+    {
+      "file": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H4.R1.lean",
+      "sha256": "673c61d047d6f8b7623ceb45156ef4ffcd7671d860191d605cdc4fd5192f029b",
+      "bytes": 2260,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.lean",
+      "receipt": "receipts/reductions--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H4.R1.json",
+      "receipt_sha256": "c71a4539c8a5f0c7546c971767b1d0226a628b936aa775ff46306787d65cf24d"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H4.R1.H1.lean",
+      "sha256": "c84f2936e28a7338bfb1d2457d60a13d2f83f9809f1574d12de19d307369e9d5",
+      "bytes": 420023,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H4.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H4.R1.H1.json",
+      "receipt_sha256": "71d63ce3d0f9ce2a04fa6538fe82c4f1e9eaa936a3430e4ea3109001efe77add"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H4.R1.H2.lean",
+      "sha256": "80ce59009e9159100a1eea29991e28dc34318558a3c50febff7b49eb3a352772",
+      "bytes": 422630,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H4.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H4.R1.H2.json",
+      "receipt_sha256": "adc0cc4fe358828afdb4d7b9ec026c427686e9d92c94de98e292a3f2e05a5a7f"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H4.R1.H3.lean",
+      "sha256": "fb71512b041bc78f61e313b2793a06d71a668fc4f6e551f602259d99a697c64b",
+      "bytes": 426144,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H4.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H3.R1.H2.R1.H4.R1.H4.R1.H3.json",
+      "receipt_sha256": "fb57c79961e554e1bfe139e45b9591b8b2cd7fa4f9249a442808683e767ea226"
+    },
+    {
+      "file": "proofs/oeis-a340230.R1.H2.R1.H3.R1.H4.lean",
+      "sha256": "52800a24d0a17ee7f7b078d99ffbe639df04e43cc3a721dd2182931afc501091",
+      "bytes": 440917,
+      "prerequisite": "reductions/oeis-a340230.R1.H2.R1.H3.R1.lean",
+      "receipt": "receipts/proofs--oeis-a340230.R1.H2.R1.H3.R1.H4.json",
+      "receipt_sha256": "bc640fd51362703e85d2349b908b428e57bf373910eaeb475a72d42f7129bea5"
+    }
+  ],
+  "checker_files": {
+    "tools/check.sh": "03997bded097075142ab95571f088482a7136b2c1c642ec0d03b4ca8f43b2018",
+    "tools/lint.py": "5a5dc580e29a3cab0bca9094f77480545baa07dab2f3431c7a02370291b1814c",
+    "tools/large_proofs.txt": "7a9617c892e3ae0df7920a030c333b7e0b64b939b23035a7c17596a24b482c73",
+    "tools/oma_stage.lean": "ccf2bd27bc87570ee91426abbac757757239c7a3087beacadca12d784c4610f4",
+    "tools/oma_audit.lean": "a02f308e18dd140361e4a3f32d2f115dea2b9bcc8d699811cf9dcb8da32b506c",
+    "tools/proof_checkout.py": "369fd772f51cea7e16f76337da8f37641182d68771ecfa0f3be0841afb855b0f",
+    "data/catalog.json": "3aca811ce338ddba582cd46aef321c3e9fe165220c77207201d3c25a21e9970e",
+    "data/extra.json": "e48871bb7f1b00596561f85b02328f17b5991562b57fbbd0fe9cc932d7a56a0a",
+    "data/extra2.json": "3cc27dfb3b289d7e5c9134dc07587d192578e73e7d4818effad85d75d97a1923",
+    "data/extra3.json.gz": "4e11e7ac496237d2d45725701ddd92ea9cf95a5b8938934182d0796018724a84",
+    "data/placeholders.json": "98184f51c141da93a807c219b9a73241229e1c4ef1ec610260dbd4278b18be50"
+  },
+  "identical_checker_revisions": [
+    "bdac2a2a6c78f1919d002d52a515c1401aa185bb",
+    "f94c4e2c5337d71e8a9946a312db1806441082fd"
+  ]
+}
