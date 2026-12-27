@@ -1,5 +1,9 @@
 import OMAReductions.R_oeis_a340230_R1_H2_R1_H3_R1_H3_R1_H2_R1_H3_R1
 import Mathlib
+-- Vioano wrote the modular Lean proof of minimality for A340230(7).
+-- Brantly Millegan (brantlymillegan), working with Codex, adapted the reduction
+-- and three case proofs for Left to Solve (receipts 70626, 70604, 70605 and 70606).
+-- chenran818 combined those cases in this file in PR #334801.
 section
 namespace OMA.R_oeis_a340230_R1_H2_R1_H3_R1_H3_R1_H2_R1_H3_R1_H2_R1
 open OMA.S_oeis_a340230
